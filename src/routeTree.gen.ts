@@ -22,6 +22,7 @@ import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangContactRouteImport } from './routes/$lang/contact'
 import { Route as LangDesignRouteImport } from './routes/$lang/design'
 import { Route as LangLinksRouteImport } from './routes/$lang/links'
+import { Route as LangPrivacidadRouteImport } from './routes/$lang/privacidad'
 import { Route as LangWebRouteImport } from './routes/$lang/web'
 import { Route as ProjectsIndexRouteImport } from './routes/projects.index'
 import { Route as ProjectsProjectIdRouteImport } from './routes/projects.$projectId'
@@ -93,6 +94,11 @@ const LangLinksRoute = LangLinksRouteImport.update({
   path: '/links',
   getParentRoute: () => LangRoute,
 } as any)
+const LangPrivacidadRoute = LangPrivacidadRouteImport.update({
+  id: '/privacidad',
+  path: '/privacidad',
+  getParentRoute: () => LangRoute,
+} as any)
 const LangWebRoute = LangWebRouteImport.update({
   id: '/web',
   path: '/web',
@@ -132,6 +138,7 @@ export interface FileRoutesByFullPath {
   '/$lang/contact': typeof LangContactRoute
   '/$lang/design': typeof LangDesignRoute
   '/$lang/links': typeof LangLinksRoute
+  '/$lang/privacidad': typeof LangPrivacidadRoute
   '/$lang/web': typeof LangWebRoute
   '/projects/$projectId': typeof ProjectsProjectIdRoute
   '/$lang/': typeof LangIndexRoute
@@ -151,6 +158,7 @@ export interface FileRoutesByTo {
   '/$lang/contact': typeof LangContactRoute
   '/$lang/design': typeof LangDesignRoute
   '/$lang/links': typeof LangLinksRoute
+  '/$lang/privacidad': typeof LangPrivacidadRoute
   '/$lang/web': typeof LangWebRoute
   '/projects/$projectId': typeof ProjectsProjectIdRoute
   '/$lang': typeof LangIndexRoute
@@ -172,6 +180,7 @@ export interface FileRoutesById {
   '/$lang/contact': typeof LangContactRoute
   '/$lang/design': typeof LangDesignRoute
   '/$lang/links': typeof LangLinksRoute
+  '/$lang/privacidad': typeof LangPrivacidadRoute
   '/$lang/web': typeof LangWebRoute
   '/projects/$projectId': typeof ProjectsProjectIdRoute
   '/$lang/': typeof LangIndexRoute
@@ -194,6 +203,7 @@ export interface FileRouteTypes {
     | '/$lang/contact'
     | '/$lang/design'
     | '/$lang/links'
+    | '/$lang/privacidad'
     | '/$lang/web'
     | '/projects/$projectId'
     | '/$lang/'
@@ -213,6 +223,7 @@ export interface FileRouteTypes {
     | '/$lang/contact'
     | '/$lang/design'
     | '/$lang/links'
+    | '/$lang/privacidad'
     | '/$lang/web'
     | '/projects/$projectId'
     | '/$lang'
@@ -233,6 +244,7 @@ export interface FileRouteTypes {
     | '/$lang/contact'
     | '/$lang/design'
     | '/$lang/links'
+    | '/$lang/privacidad'
     | '/$lang/web'
     | '/projects/$projectId'
     | '/$lang/'
@@ -346,6 +358,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangLinksRouteImport
       parentRoute: typeof LangRoute
     }
+    '/$lang/privacidad': {
+      id: '/$lang/privacidad'
+      path: '/privacidad'
+      fullPath: '/$lang/privacidad'
+      preLoaderRoute: typeof LangPrivacidadRouteImport
+      parentRoute: typeof LangRoute
+    }
     '/$lang/web': {
       id: '/$lang/web'
       path: '/web'
@@ -390,6 +409,7 @@ interface LangRouteChildren {
   LangContactRoute: typeof LangContactRoute
   LangDesignRoute: typeof LangDesignRoute
   LangLinksRoute: typeof LangLinksRoute
+  LangPrivacidadRoute: typeof LangPrivacidadRoute
   LangWebRoute: typeof LangWebRoute
   LangIndexRoute: typeof LangIndexRoute
   LangProjectsProjectIdRoute: typeof LangProjectsProjectIdRoute
@@ -402,6 +422,7 @@ const LangRouteChildren: LangRouteChildren = {
   LangContactRoute: LangContactRoute,
   LangDesignRoute: LangDesignRoute,
   LangLinksRoute: LangLinksRoute,
+  LangPrivacidadRoute: LangPrivacidadRoute,
   LangWebRoute: LangWebRoute,
   LangIndexRoute: LangIndexRoute,
   LangProjectsProjectIdRoute: LangProjectsProjectIdRoute,
