@@ -10,8 +10,7 @@ import { ServicesSection } from "@/components/ServicesSection";
 import { ProcessSection } from "@/components/ProcessSection";
 import { ShowreelSection } from "@/components/ShowreelSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
-import { HeroCanvas } from "@/components/HeroCanvas";
-import { SafeBoundary } from "@/components/SafeBoundary";
+import { HeroGrid } from "@/components/HeroGrid";
 import { buildSeo, absoluteUrl, servicesJsonLd, type Locale } from "@/lib/seo";
 
 const HOME_SEO = {
@@ -77,43 +76,12 @@ function useScrollReveal() {
 
 export function HeroSection() {
   const { t, lang } = useI18n();
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
-  const [isHovered, setIsHovered] = useState(false);
-  const heroRef = useRef<HTMLDivElement>(null);
-
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!heroRef.current) return;
-    const rect = heroRef.current.getBoundingClientRect();
-    setMousePos({
-      x: e.clientX - rect.left,
-      y: e.clientY - rect.top,
-    });
-  };
 
   return (
     <section id="top" className="relative px-6 pb-16 pt-24 md:pb-24 md:pt-32">
-      <div
-        ref={heroRef}
-        onMouseMove={handleMouseMove}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-        className="relative"
-      >
-        {/* Interactive Radial Spotlight Follower */}
-        <div
-          className="pointer-events-none absolute -top-44 -bottom-24 left-0 right-0 hidden md:block transition-opacity duration-700 ease-out"
-          style={{
-            opacity: isHovered ? 1 : 0,
-            background: `radial-gradient(650px circle at ${mousePos.x}px ${mousePos.y + 160}px, rgba(255, 77, 0, 0.12), transparent 80%)`,
-          }}
-        />
-
-        {/* On mobile the 3D character renders as an inline stage at the top of
-            the hero; on desktop it portals to a fixed background layer. Wrapped
-            so a failed model load degrades instead of crashing the page. */}
-        <SafeBoundary>
-          <HeroCanvas />
-        </SafeBoundary>
+      <div className="relative">
+        {/* Static grid backdrop: no animation, no filters, no WebGL. */}
+        <HeroGrid />
 
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="animate-reveal flex flex-col gap-6">

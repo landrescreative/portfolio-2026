@@ -1,4 +1,4 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+﻿import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
@@ -22,7 +22,7 @@ import { I18nProvider } from "../lib/i18n";
 import { absoluteUrl, jsonLdMeta, localeFromPathname, siteJsonLd, SITE_NAME } from "../lib/seo";
 import { Navbar } from "../components/Navbar";
 import { PageTransition } from "../components/PageTransition";
-import { Preloader } from "../components/Preloader";
+// Preloader retired: the hero no longer loads a 3D model to wait for.
 import { CustomCursor } from "../components/CustomCursor";
 import { ScrollProgress } from "../components/ScrollProgress";
 
@@ -32,10 +32,10 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <h1 className="font-serif text-8xl font-bold tracking-tight text-accent">404</h1>
         <h2 className="mt-4 font-serif text-3xl font-semibold">
-          Página no encontrada / Page not found
+          PÃ¡gina no encontrada / Page not found
         </h2>
         <p className="mt-3 text-sm text-muted leading-relaxed">
-          La página que buscas no existe o ha sido movida.
+          La pÃ¡gina que buscas no existe o ha sido movida.
         </p>
         <div className="mt-8">
           <Link
@@ -62,10 +62,10 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
     <div className="flex min-h-screen items-center justify-center bg-canvas px-6 text-ink">
       <div className="max-w-md text-center">
         <h1 className="font-serif text-3xl font-semibold tracking-tight">
-          Algo no salió como esperábamos
+          Algo no saliÃ³ como esperÃ¡bamos
         </h1>
         <p className="mt-3 text-sm text-muted leading-relaxed">
-          Hubo un inconveniente al cargar esta sección. Puedes intentar recargar o volver al inicio.
+          Hubo un inconveniente al cargar esta secciÃ³n. Puedes intentar recargar o volver al inicio.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <button
@@ -96,31 +96,31 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#141414" },
       // Fallbacks: every page overrides these through `buildSeo()`.
-      { title: `${SITE_NAME} · Creative Developer & UI/UX Designer` },
+      { title: `${SITE_NAME} Â· Creative Developer & UI/UX Designer` },
       {
         name: "description",
         content:
-          "Portfolio of Luis Andrés, Creative Developer and UI/UX Designer specializing in React, Next.js, Webflow, Astro and DevOps Linux.",
+          "Portfolio of Luis AndrÃ©s, Creative Developer and UI/UX Designer specializing in React, Next.js, Webflow, Astro and DevOps Linux.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: SITE_NAME },
-      { property: "og:title", content: "Luis Andrés (LANDRES) · Creative Developer & 3D Artist" },
+      { property: "og:title", content: "Luis AndrÃ©s (LANDRES) Â· Creative Developer & 3D Artist" },
       {
         property: "og:description",
         content:
-          "Portfolio of Luis Andrés, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
+          "Portfolio of Luis AndrÃ©s, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
       },
       { property: "og:image", content: absoluteUrl("/uploads/landres-banner.jpg") },
-      { property: "og:image:alt", content: "LANDRES · Creative Direction & Digital Portfolio" },
+      { property: "og:image:alt", content: "LANDRES Â· Creative Direction & Digital Portfolio" },
       { property: "og:locale", content: "es_MX" },
       { property: "og:locale:alternate", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Luis Andrés (LANDRES) · Creative Developer & 3D Artist" },
+      { name: "twitter:title", content: "Luis AndrÃ©s (LANDRES) Â· Creative Developer & 3D Artist" },
       {
         name: "twitter:description",
         content:
-          "Portfolio of Luis Andrés, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
+          "Portfolio of Luis AndrÃ©s, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
       },
       { name: "twitter:image", content: absoluteUrl("/uploads/landres-banner.jpg") },
       ...jsonLdMeta(siteJsonLd()),
@@ -135,7 +135,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/favicon.png" },
     ],
     // Vercel Web Analytics + Speed Insights (privacy-friendly, no cookies).
-    // Enable both in the Vercel dashboard (Project · Analytics / Speed Insights);
+    // Enable both in the Vercel dashboard (Project Â· Analytics / Speed Insights);
     // until then these paths 404 harmlessly.
     scripts: [
       { src: "/_vercel/insights/script.js", defer: true },
@@ -189,7 +189,6 @@ function RootComponent() {
       <I18nProvider initialLanguage={lang}>
         <ScrollProgress />
         <CustomCursor />
-        <Preloader />
         <PageTransition>
           {!isLinkBio && <Navbar />}
           {/* Required: nested routes render here with page transition animations */}
