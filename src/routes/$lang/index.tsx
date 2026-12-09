@@ -78,7 +78,7 @@ export function HeroSection() {
   const { t, lang } = useI18n();
 
   return (
-    <section id="top" className="relative px-6 pb-16 pt-24 md:pb-24 md:pt-32">
+    <section id="top" className="relative px-6 pb-10 pt-24 md:pb-16 md:pt-28">
       <div className="relative">
         {/* Static grid backdrop: no animation, no filters, no WebGL. */}
         <HeroGrid />
@@ -95,7 +95,7 @@ export function HeroSection() {
               </span>
             </div>
 
-            <h1 className="font-serif leading-[0.88] tracking-tighter text-balance text-6xl sm:text-7xl md:text-[clamp(6rem,12vw,12rem)]">
+            <h1 className="font-serif leading-[0.88] tracking-tighter text-balance text-6xl sm:text-7xl md:text-[clamp(5.5rem,10vw,10.5rem)]">
               {t.hero.titleLine1}
               <br />
               <span className="italic text-accent transition-colors duration-300 hover:text-ink">
@@ -308,7 +308,7 @@ function Index() {
         <HeroSection />
 
         {/* Diagonal Ticker Tape Ribbon */}
-        <div className="relative z-20 my-8 w-full overflow-hidden py-4">
+        <div className="relative z-20 mt-0 mb-10 w-full overflow-hidden py-3">
           <div className="w-full -rotate-1 overflow-hidden whitespace-nowrap bg-ink py-7 text-canvas">
             <div className="animate-marquee flex w-max items-center gap-12 px-6">
               {[...tickerItems, ...tickerItems].map((label, i) => (

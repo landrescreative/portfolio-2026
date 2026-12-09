@@ -257,7 +257,7 @@ export const projectsData: Record<string, ProjectDetail> = {
     year: "2025",
     role: { es: "Diseñador UI/UX & Prototipado", en: "UI/UX Designer & Prototyping" },
     liveUrl: "https://vivavia.com",
-    coverImage: "/uploads/vivavia website.webp",
+    coverImage: "/uploads/vivavia-mockup.webp",
     techStack: ["Figma", "Design Systems", "Framer", "React"],
     overview: {
       es: "VIVAVIA conecta a viajeros exigentes con experiencias turísticas exclusivas alrededor del mundo. Diseñamos una interfaz visual inspiradora que simplifica el proceso de búsqueda, selección y cotización de itinerarios personalizados.",
@@ -309,7 +309,7 @@ export const projectsData: Record<string, ProjectDetail> = {
         span: "half",
       },
       {
-        src: "/uploads/vivavia-mockup.webp",
+        src: "/uploads/vivavia website.webp",
         alt: "VIVAVIA Brand Mockup",
         caption: { es: "Mockup de identidad de marca", en: "Brand identity mockup" },
         span: "half",
@@ -557,7 +557,7 @@ export const projectsData: Record<string, ProjectDetail> = {
     client: "Scoop Doggy Dog Inc.",
     year: "2025",
     role: { es: "Diseñador de Marca & UI/UX", en: "Brand & UI/UX Designer" },
-    coverImage: "/uploads/scoop-doggy-cover.webp",
+    coverImage: "/uploads/scoop-doggy-mockup.webp",
     techStack: ["Figma", "Illustrator", "React", "Webflow"],
     overview: {
       es: "Scoop Doggy Dog ofrece servicios profesionales de mantenimiento y limpieza para dueños de mascotas. Diseñamos una identidad de marca vibrante, amigable y confiable.",
@@ -993,7 +993,7 @@ export const projectsData: Record<string, ProjectDetail> = {
     client: "Romero Motor",
     year: "2026",
     role: { es: "Diseñador UI/UX & Desarrollador Web", en: "UI/UX Designer & Web Developer" },
-    coverImage: "/uploads/Mockup RomeroMotor.webp",
+    coverImage: "/uploads/romero-motor-mockup.webp",
     techStack: ["React", "TypeScript", "Tailwind CSS", "Figma", "UI/UX Design"],
     overview: {
       es: "Romero Motor es un concesionario automotriz enfocado en vehículos de ocasión y nuevos. Desarrollamos una presencia web moderna con buscador avanzado de vehículos, fichas técnicas interactivas y contacto directo por WhatsApp.",
@@ -1465,7 +1465,7 @@ export const projectsData: Record<string, ProjectDetail> = {
       es: "Diseñador UI/UX & Especialista Web / SEO",
       en: "UI/UX Designer & Web / SEO Specialist",
     },
-    coverImage: "/uploads/remedy-pain-spine.webp",
+    coverImage: "/uploads/remedy-pain-spine-mockup.webp",
     techStack: [
       "WordPress",
       "Elementor",
@@ -1730,7 +1730,7 @@ export const projectsData: Record<string, ProjectDetail> = {
       es: "Diseñador UI/UX & Dirección de Arte Digital",
       en: "UI/UX Designer & Digital Art Director",
     },
-    coverImage: "/uploads/dr-neus-munoz-thumb.webp",
+    coverImage: "/uploads/dr-neus-cover.webp",
     techStack: [
       "Figma",
       "UI/UX Design",
