@@ -434,6 +434,113 @@ export const projectsData: Record<string, ProjectDetail> = {
     ],
   },
 
+  "design-medicine": {
+    id: "design-medicine",
+    title: {
+      es: "Design Medicine",
+      en: "Design Medicine",
+    },
+    subtitle: {
+      es: "Sitio bilingüe de reservas para Faces & Whales, la expedición de lectura de rostro entre ballenas jorobadas en Bahía de Banderas.",
+      en: "Bilingual booking site for Faces & Whales, a face-reading expedition among humpback whales in Bahía de Banderas.",
+    },
+    category: "web",
+    categoryLabel: {
+      es: "Sitio Web & Reservas",
+      en: "Website & Bookings",
+    },
+    tag: {
+      es: "Web · Reservas · Bilingüe",
+      en: "Web · Bookings · Bilingual",
+    },
+    client: "Design Medicine",
+    year: "2026",
+    role: {
+      es: "Diseño y desarrollo web",
+      en: "Web design & development",
+    },
+    liveUrl: "https://www.designmedicine.org",
+    coverImage: "/uploads/design-medicine-cover.webp",
+    techStack: [
+      "Next.js 14",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "next-intl",
+      "Stripe",
+      "Framer Motion",
+    ],
+    overview: {
+      es: "Design Medicine organiza experiencias de lectura de rostro en entornos naturales. Faces & Whales es su edición 2027: cuatro días y tres noches en Bucerías, Nayarit, entre ballenas jorobadas. El sitio presenta el programa día a día, las ediciones anteriores y una reserva que cobra en línea, en español e inglés, con la fotografía del océano como argumento principal.",
+      en: "Design Medicine runs face-reading experiences in natural settings. Faces & Whales is its 2027 edition: four days and three nights in Bucerías, Nayarit, among humpback whales. The site presents the day-by-day program, past editions, and an online booking flow in Spanish and English, with ocean photography as the main argument.",
+    },
+    challenge: {
+      es: "La experiencia se vende por confianza y por el lugar. Había que explicar logística, fechas, precio y qué incluye sin convertir la página en un folleto, y hacerlo en dos idiomas para un público que llega desde fuera de México. El equipo es pequeño: el sitio tenía que funcionar sin mantenimiento diario.",
+      en: "The experience sells on trust and on the place itself. The task was to explain logistics, dates, price, and what is included without turning the page into a brochure, in two languages for an audience travelling from abroad. The team is small, so the site had to run without daily maintenance.",
+    },
+    solution: {
+      es: "Un sitio estático en Next.js con rutas por idioma, cabecera fotográfica a pantalla completa y secciones de programa, ediciones anteriores y contacto. La reserva se resuelve con un enlace de pago de Stripe integrado en la página, con el cargo por tarjeta advertido antes de pagar. Todo se sirve como HTML estático para cargar rápido desde el móvil.",
+      en: "A static Next.js site with per-language routes, a full-bleed photographic hero, and sections for program, past editions, and contact. Booking runs through an integrated Stripe payment link, with the card fee disclosed before paying. Everything ships as static HTML so it loads fast on mobile.",
+    },
+    deliverables: {
+      es: [
+        "Sitio bilingüe con rutas en español e inglés",
+        "Programa por día, sedes y equipo",
+        "Galería de ediciones anteriores",
+        "Reserva con pago en línea (Stripe)",
+        "Alta de newsletter y contacto",
+        "Metadatos y base de SEO por idioma",
+      ],
+      en: [
+        "Bilingual site with Spanish and English routes",
+        "Day-by-day program, venues, and team",
+        "Gallery of past editions",
+        "Online booking with Stripe",
+        "Newsletter signup and contact",
+        "Per-language metadata and SEO baseline",
+      ],
+    },
+    metrics: [
+      { label: { es: "Idiomas", en: "Languages" }, value: "ES / EN" },
+      { label: { es: "Experiencia", en: "Experience" }, value: "4 días · 3 noches" },
+      { label: { es: "Reserva", en: "Booking" }, value: "USD 2,199" },
+    ],
+    industry: {
+      es: "Turismo de experiencia & bienestar",
+      en: "Experience travel & wellness",
+    },
+    status: "completed",
+    gallery: [
+      {
+        src: "/uploads/design-medicine-poster.webp",
+        alt: "Design Medicine Faces & Whales cartel del proyecto",
+        caption: {
+          es: "Cartel del proyecto con la fotografía de la expedición",
+          en: "Project poster built around the expedition photography",
+        },
+        span: "full",
+      },
+      {
+        src: "/uploads/design-medicine-web.webp",
+        alt: "Portada del sitio Faces & Whales",
+        caption: {
+          es: "Portada del sitio con fechas, sede y reserva a la vista",
+          en: "Site hero with dates, venue, and booking in view",
+        },
+        span: "half",
+      },
+      {
+        src: "/uploads/design-medicine-mobile.webp",
+        alt: "Vista móvil del sitio Faces & Whales",
+        caption: {
+          es: "Vista móvil, donde llega la mayor parte del tráfico",
+          en: "Mobile view, where most of the traffic lands",
+        },
+        span: "half",
+      },
+    ],
+  },
+
   "scoop-doggy": {
     id: "scoop-doggy",
     title: {

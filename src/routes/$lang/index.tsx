@@ -310,7 +310,7 @@ function Index() {
         "next-era",
         "veravetalize",
         "dra-neus-munoz",
-        "art-toy-conejo",
+        "design-medicine",
         "casa-tonala",
         "scoop-doggy",
       ];
