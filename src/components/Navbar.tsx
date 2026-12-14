@@ -35,13 +35,13 @@ export function Navbar() {
   return (
     <>
       <nav className="fixed top-0 left-0 z-50 w-full border-b border-ink/10 bg-canvas/80 text-ink backdrop-blur-md transition-all duration-300">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:py-6">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-5 sm:gap-4 sm:px-6 md:py-6">
           {/* Logo / Name */}
           <Link
             to="/$lang"
             params={{ lang }}
             onClick={() => setIsOpen(false)}
-            className="flex items-center gap-2.5 transition-opacity hover:opacity-85"
+            className="flex shrink-0 items-center gap-2.5 transition-opacity hover:opacity-85"
             aria-label="Luis Andrés · Inicio"
           >
             <img
@@ -49,12 +49,12 @@ export function Navbar() {
               alt="LANDRES Logo"
               decoding="async"
               {...imageSize("/uploads/logo-black-and-orange.webp")}
-              className="h-9 w-auto md:h-10 object-contain"
+              className="h-8 w-auto object-contain max-[359px]:h-7 sm:h-9 md:h-10"
             />
           </Link>
 
           {/* Nav Items & Controls */}
-          <div className="flex items-center gap-4 md:gap-8">
+          <div className="flex shrink-0 items-center gap-3 sm:gap-4 md:gap-8">
             {/* Desktop Links */}
             <div className="hidden items-center gap-8 md:flex">
               {links.map((link) => (

@@ -31,7 +31,7 @@ export function LanguageSwitcher() {
 
   return (
     <div
-      className="inline-flex items-center rounded-full border border-ink/15 bg-surface/80 p-0.5 font-sans text-xs tracking-wider text-ink shadow-sm backdrop-blur-md"
+      className="inline-flex shrink-0 items-center rounded-full border border-ink/15 bg-surface/80 p-0.5 font-sans text-xs tracking-wider text-ink shadow-sm backdrop-blur-md"
       role="group"
       aria-label="Idioma / Language"
     >
@@ -44,7 +44,7 @@ export function LanguageSwitcher() {
             hrefLang={locale}
             aria-current={isActive ? "true" : undefined}
             onClick={() => rememberLocale(locale)}
-            className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-widest transition-all duration-300 ${
+            className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest transition-all duration-300 sm:px-3 ${
               isActive
                 ? "bg-ink text-canvas shadow-md scale-[1.03]"
                 : "text-ink/70 hover:text-ink hover:scale-105"
