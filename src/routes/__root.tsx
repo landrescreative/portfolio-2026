@@ -32,10 +32,10 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <h1 className="font-serif text-8xl font-bold tracking-tight text-accent">404</h1>
         <h2 className="mt-4 font-serif text-3xl font-semibold">
-          PÃ¡gina no encontrada / Page not found
+          Página no encontrada / Page not found
         </h2>
         <p className="mt-3 text-sm text-muted leading-relaxed">
-          La pÃ¡gina que buscas no existe o ha sido movida.
+          La página que buscas no existe o ha sido movida.
         </p>
         <div className="mt-8">
           <Link
@@ -62,10 +62,10 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
     <div className="flex min-h-screen items-center justify-center bg-canvas px-6 text-ink">
       <div className="max-w-md text-center">
         <h1 className="font-serif text-3xl font-semibold tracking-tight">
-          Algo no saliÃ³ como esperÃ¡bamos
+          Algo no salió como esperábamos
         </h1>
         <p className="mt-3 text-sm text-muted leading-relaxed">
-          Hubo un inconveniente al cargar esta secciÃ³n. Puedes intentar recargar o volver al inicio.
+          Hubo un inconveniente al cargar esta sección. Puedes intentar recargar o volver al inicio.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <button
@@ -96,31 +96,34 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#141414" },
       // Fallbacks: every page overrides these through `buildSeo()`.
-      { title: `${SITE_NAME} Â· Creative Developer & UI/UX Designer` },
+      { title: `${SITE_NAME} · Desarrollo Web, IA & Automatización` },
       {
         name: "description",
         content:
-          "Portfolio of Luis AndrÃ©s, Creative Developer and UI/UX Designer specializing in React, Next.js, Webflow, Astro and DevOps Linux.",
+          "Portafolio de Luis Andrés (LANDRES): desarrollo web, agentes de IA, automatización con n8n y servidores VPS con Docker y Coolify. También 3D y motion.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: SITE_NAME },
-      { property: "og:title", content: "Luis AndrÃ©s (LANDRES) Â· Creative Developer & 3D Artist" },
+      { property: "og:title", content: "Luis Andrés (LANDRES) · Web Development, AI & Automation" },
       {
         property: "og:description",
         content:
-          "Portfolio of Luis AndrÃ©s, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
+          "Portfolio of Luis Andrés (LANDRES): web development, AI agents, n8n automation and VPS servers with Docker and Coolify. Plus 3D and motion.",
       },
       { property: "og:image", content: absoluteUrl("/uploads/landres-banner.jpg") },
-      { property: "og:image:alt", content: "LANDRES Â· Creative Direction & Digital Portfolio" },
+      { property: "og:image:alt", content: "LANDRES · Web Development, AI & 3D" },
       { property: "og:locale", content: "es_MX" },
       { property: "og:locale:alternate", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Luis AndrÃ©s (LANDRES) Â· Creative Developer & 3D Artist" },
+      {
+        name: "twitter:title",
+        content: "Luis Andrés (LANDRES) · Web Development, AI & Automation",
+      },
       {
         name: "twitter:description",
         content:
-          "Portfolio of Luis AndrÃ©s, Creative Developer and 3D Animator specializing in Web Development, Motion Graphics and Interactive Experiences.",
+          "Portfolio of Luis Andrés (LANDRES): web development, AI agents, n8n automation and VPS servers with Docker and Coolify. Plus 3D and motion.",
       },
       { name: "twitter:image", content: absoluteUrl("/uploads/landres-banner.jpg") },
       ...jsonLdMeta(siteJsonLd()),
@@ -135,7 +138,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/favicon.png" },
     ],
     // Vercel Web Analytics + Speed Insights (privacy-friendly, no cookies).
-    // Enable both in the Vercel dashboard (Project Â· Analytics / Speed Insights);
+    // Enable both in the Vercel dashboard (Project · Analytics / Speed Insights);
     // until then these paths 404 harmlessly.
     scripts: [
       { src: "/_vercel/insights/script.js", defer: true },

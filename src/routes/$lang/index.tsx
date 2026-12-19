@@ -15,14 +15,14 @@ import { buildSeo, absoluteUrl, servicesJsonLd, type Locale } from "@/lib/seo";
 
 const HOME_SEO = {
   es: {
-    title: "Luis Andrés (LANDRES) · Creative Developer, UI/UX & 3D Artist",
+    title: "Luis Andrés (LANDRES) · Desarrollo Web, IA/n8n y Servidores",
     description:
-      "Luis Andrés (LANDRES) diseña y construye productos digitales para startups y agencias: UI/UX, desarrollo web (React, Next.js, Astro, Webflow), 3D y DevOps Linux. De Figma a servidor.",
+      "Luis Andrés (LANDRES): desarrollo web (WordPress, Elementor, Bricks, Next.js, React), agentes de IA y automatización con n8n, y servidores VPS con Docker y Coolify. Más 3D y motion.",
   },
   en: {
-    title: "Luis Andrés (LANDRES) · Creative Developer, UI/UX & 3D Artist",
+    title: "Luis Andrés (LANDRES) · Web Development, AI/n8n & Servers",
     description:
-      "Luis Andrés (LANDRES) designs and builds digital products for startups and agencies: UI/UX, web development (React, Next.js, Astro, Webflow), 3D and Linux DevOps. From Figma to server.",
+      "Luis Andrés (LANDRES): web development (WordPress, Elementor, Bricks, Next.js, React), AI agents and n8n automation, and VPS servers with Docker and Coolify. Plus 3D and motion.",
   },
 } as const;
 
@@ -183,7 +183,7 @@ function ProjectPreviewCard({ project, isSingle }: { project: ProjectDetail; isS
         : project.id === "reflejos-vfx"
           ? "VFX & Compositing"
           : project.id === "naxine"
-            ? tx(lang, "Plataforma Destacada", "Featured Platform")
+            ? t.work.featuredBadge
             : undefined;
 
   return (
@@ -274,13 +274,14 @@ function Index() {
 
   const displayedProjects = useMemo(() => {
     if (selectedCategory === "all") {
+      // Web development leads the selection; 3D stays visible as the closing card.
       const flagshipIds = [
+        "naxine",
         "next-era",
-        "veravetalize",
-        "dra-neus-munoz",
         "design-medicine",
+        "dra-neus-munoz",
+        "veravetalize",
         "casa-tonala",
-        "scoop-doggy",
       ];
       const flagships = flagshipIds
         .map((id) => projectsData[id])

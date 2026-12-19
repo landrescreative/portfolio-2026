@@ -27,10 +27,11 @@ export function ContactForm() {
       ? "Thanks for reaching out! I received your message and will get back to you within 24 hours. In the meantime, feel free to browse my work at https://www.landrescreative.com\n\nLuis Andrés · LANDRES"
       : "¡Gracias por escribirme! Recibí tu mensaje y te responderé en menos de 24 horas. Mientras tanto, puedes ver mi trabajo en https://www.landrescreative.com\n\nLuis Andrés · LANDRES";
 
-  const serviceOptions: { key: "web" | "ui" | "devops" | "other"; label: string }[] = [
+  const serviceOptions: { key: "web" | "ia" | "devops" | "ui" | "other"; label: string }[] = [
     { key: "web", label: t.contact.services.web },
-    { key: "ui", label: t.contact.services.ui },
+    { key: "ia", label: t.contact.services.ia },
     { key: "devops", label: t.contact.services.devops },
+    { key: "ui", label: t.contact.services.ui },
     { key: "other", label: t.contact.services.other },
   ];
 

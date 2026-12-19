@@ -10,16 +10,17 @@ export const es: Translations = {
   },
   hero: {
     name: "Luis Andrés",
-    role: "Desarrollador Creativo & Diseñador UI/UX",
+    role: "Desarrollador Web · IA & Automatización",
     available: "Disponible para trabajar",
     selectedWorks: "Proyectos Seleccionados · 2026",
     titleLine1: "Hey, soy",
     titleLine2: "Luis Andrés.",
     downloadCv: "Descargar CV",
     exploreProjects: "Explorar Proyectos",
-    bioPart1: "Diseño y construyo productos digitales para ",
+    bioPart1: "Desarrollo web, IA y automatización para ",
     bioHighlight: "startups y agencias",
-    bioPart2: ", de Figma a servidor: UI/UX, desarrollo web y 3D.",
+    bioPart2:
+      ": WordPress (Elementor, Bricks), Next.js/React, agentes de IA, flujos en n8n y servidores VPS con Docker y Coolify. También 3D y motion.",
     experienceLabel: "Experiencia",
     experienceValue: "6 Años",
     locationLabel: "Ubicación",
@@ -133,73 +134,62 @@ export const es: Translations = {
   },
   ticker: {
     items: [
-      "Diseño UI/UX",
       "Desarrollo Web",
-      "React & Next.js",
-      "3D & Motion",
-      "DevOps Linux",
-      "Astro & WordPress",
-      "Webflow & Framer",
+      "IA & Automatización n8n",
+      "Agentes IA · Chatbots · RAG",
+      "Next.js · React · TypeScript",
+      "WordPress · Elementor · Bricks",
+      "WooCommerce",
+      "Docker · Coolify · VPS Linux",
+      "Astro · PHP · Node.js",
       "SEO & Performance",
-      "Branding & Identidad",
-      "SaaS & Plataformas",
+      "3D & Motion",
     ],
   },
   services: {
     title: "Servicios",
-    subtitle: "Mis Especialidades",
+    subtitle:
+      "Desarrollo web, IA, automatización, servidores y 3D. De Figma a producción, con un solo interlocutor.",
     items: [
       {
         number: "01",
-        title: "Diseño Web | Diseño UI",
-        tagline: "Diseñamos tu sitio web.",
+        title: "Desarrollo Web",
+        tagline: "Webs y plataformas a medida, rápidas y fáciles de gestionar.",
         description:
-          "Creación de interfaces estéticas, funcionales y adaptadas a la identidad de tu marca para cautivar a tus clientes.",
-        deliverables: [
-          "Diseño en Figma",
-          "Sistemas de Diseño",
-          "Prototipado Interactivo",
-          "Responsive UI",
-        ],
+          "WordPress (Elementor, Bricks, WooCommerce) o Next.js y React para plataformas a medida.",
+        stack: "WordPress · Elementor · Bricks · WooCommerce · Next.js · React",
       },
       {
         number: "02",
-        title: "Desarrollo Web",
-        tagline: "Lanzamos y mantenemos tu sitio web.",
+        title: "IA, Agentes & Automatización",
+        tagline: "Automatiza tareas y atiende a tus clientes con IA.",
         description:
-          "Programación frontend y backend rápida, segura y optimizada para buscadores (SEO) y alta conversión.",
-        deliverables: [
-          "React / Next.js / Astro",
-          "Webflow & Framer",
-          "SEO & Velocidad WPO",
-          "Mantenimiento Nube",
-        ],
+          "Flujos en n8n, agentes de IA y chatbots conectados a WhatsApp, Telegram, Slack o tu CRM.",
+        stack: "n8n · OpenAI · Claude · Gemini · DeepSeek · RAG · MCP",
       },
       {
         number: "03",
-        title: "Diseño UX",
-        tagline: "Te guiamos a crear un producto exitoso.",
+        title: "Servidores & Infraestructura",
+        tagline: "Tu web en un VPS propio, segura y sin sustos.",
         description:
-          "Investigación, arquitectura de información y flujos de usuario optimizados para garantizar la mejor experiencia.",
-        deliverables: [
-          "Arquitectura de Información",
-          "Mapas de Flujo de Usuario",
-          "Optimización CRO",
-          "Pruebas de Usabilidad",
-        ],
+          "Docker, Coolify, Traefik o Nginx con SSL, respaldos automáticos y monitoreo en tu VPS Linux.",
+        stack: "VPS Linux · Docker · Coolify · Traefik · Nginx · SSL",
       },
       {
         number: "04",
-        title: "3D & Motion Graphics",
-        tagline: "Damos vida y dimensión visual a tu marca.",
+        title: "Diseño UI/UX & Producto",
+        tagline: "Interfaces claras que convierten visitas en clientes.",
         description:
-          "Animación 3D, gráficos en movimiento y postproducción de video para destacar sobre la competencia.",
-        deliverables: [
-          "Modelado 3D & Cinema 4D",
-          "Gráficos en Movimiento",
-          "Postproducción de Video",
-          "WebGL & Three.js",
-        ],
+          "Interfaz, sistema de diseño y flujos en Figma, con foco en claridad, usabilidad y conversión.",
+        stack: "Figma · Sistemas de diseño · Prototipado · CRO · Usabilidad",
+      },
+      {
+        number: "05",
+        title: "3D & Motion Graphics",
+        tagline: "El plus visual: 3D, animación y video para tu marca.",
+        description:
+          "Modelado y animación en Blender, motion graphics y piezas WebGL con Three.js cuando el proyecto lo pide.",
+        stack: "Blender · After Effects · Motion Graphics · Three.js · WebGL",
       },
     ],
   },
@@ -285,28 +275,28 @@ export const es: Translations = {
     experienceYears: "6 Años de Experiencia",
     moreAboutMe: "Conoce mi trayectoria y experiencia →",
     statementPart1:
-      "Soluciones digitales de alto impacto construidas con precisión técnica, interfaces intuitivas e ",
-    statementHighlight: "infraestructura confiable en la nube.",
+      "Soluciones digitales de alto impacto construidas con precisión técnica, interfaces intuitivas, ",
+    statementHighlight: "automatización con IA e infraestructura confiable en la nube.",
     devLabel: "Desarrollo Web & Frontend",
     devCopy:
-      "React, Next.js, TypeScript, Astro, Webflow, Framer y WordPress, diseñados para velocidad, SEO y conversión.",
+      "WordPress (Elementor, Bricks, WooCommerce), Next.js, React, TypeScript, Astro y Node.js, diseñados para velocidad, SEO y conversión.",
     interfaceLabel: "Diseño & UI/UX",
     interfaceCopy:
       "Diseño de producto e interfaz en Figma enfocados en claridad, sistemas de diseño y flujos de usuario orientados a conversión.",
-    motionLabel: "DevOps & SysAdmin Linux",
+    motionLabel: "IA, Automatización & Servidores",
     motionCopy:
-      "Administración de servidores Linux, despliegue automatizado de aplicaciones, mantenimiento y monitoreo para alta disponibilidad.",
+      "Flujos en n8n, agentes de IA y chatbots (RAG, MCP), servidores VPS Linux con Docker, Coolify, Traefik/Nginx y respaldos automáticos.",
   },
   aboutPage: {
     backToHome: "← Volver al Inicio",
     title: "Sobre Mí y Mi Trayectoria",
     subtitle:
-      "Diseño y construyo productos digitales para startups y agencias, de Figma a servidor. UI/UX, desarrollo web, 3D y DevOps Linux, con más de 6 años de experiencia.",
+      "Diseño y construyo productos digitales para startups y agencias, de Figma a servidor: desarrollo web, IA y automatización con n8n, servidores y 3D, con más de 6 años de experiencia.",
     storyTitle: "Mi Historia y Enfoque",
     storyP1:
-      "Soy diseñador UI/UX y desarrollador web con experiencia en WordPress, Webflow, React, Next.js, Node.js, Expo, Astro, Framer y GHL (GoHighLevel). Trabajo tanto con sitios estáticos como con plataformas CMS y aplicaciones web modernas, adaptándome según las necesidades del proyecto.",
+      "Soy desarrollador web y diseñador UI/UX con experiencia en WordPress (Elementor, Bricks Builder y WooCommerce), Next.js, React, TypeScript, Astro, PHP, Node.js, Webflow y GHL (GoHighLevel). Construyo desde webs corporativas fáciles de gestionar hasta plataformas y aplicaciones web a medida.",
     storyP2:
-      "Además del desarrollo frontend, me especializo en DevOps y SysAdmin con enfoque en servidores Linux, proxy NGINX, despliegue automatizado, mantenimiento y monitoreo en la nube. Esto me permite no solo diseñar y programar, sino garantizar que cada proyecto esté en línea, sea ultra rápido, seguro y funcione sin errores.",
+      "Además, diseño automatizaciones y flujos complejos en n8n (webhooks, sub-workflows, cron, reintentos y alertas) y agentes de IA y chatbots con OpenAI, Claude, Gemini y DeepSeek, incluyendo RAG y MCP. Los conecto con WhatsApp Business API, Telegram, Slack, Discord, SMTP y CRM, y despliego los proyectos en servidores VPS Linux con Docker, Coolify y Traefik o Nginx con SSL y respaldos automáticos.",
     experienceTitle: "Experiencia Laboral",
     trustedSubtitle:
       "Estas empresas han confiado en mis servicios. Apasionados de crear conexiones con múltiples empresas.",
@@ -356,7 +346,7 @@ export const es: Translations = {
     titleLine1: "Construyamos algo",
     titleLine2: "excepcional juntos.",
     subtitle:
-      "¿Tienes un proyecto en mente, necesitas una aplicación web personalizada o quieres consultar sobre infraestructura DevOps Linux? Envía un mensaje a continuación o escríbeme directamente.",
+      "¿Tienes un proyecto en mente, necesitas una aplicación web a medida o quieres automatizar tu negocio con IA, n8n o chatbots? También puedo ayudarte con servidores VPS, Docker y Coolify. Envía un mensaje o escríbeme directamente.",
     nameLabel: "Tu Nombre",
     namePlaceholder: "Juan Pérez",
     emailLabel: "Correo Electrónico",
@@ -364,8 +354,9 @@ export const es: Translations = {
     serviceLabel: "Estoy interesado en...",
     services: {
       web: "Desarrollo Web",
+      ia: "IA & Automatización",
+      devops: "DevOps & Servidores",
       ui: "Diseño UI/UX",
-      devops: "DevOps y Nube",
       other: "Otro / Consulta",
     },
     messageLabel: "Detalles del Proyecto",
@@ -466,7 +457,7 @@ export const es: Translations = {
         number: "02",
         title: "Definir la solución",
         description:
-          "Traduzco esa necesidad en un plan a medida: diseño, desarrollo web, 3D, contenido o una combinación. Con alcance, plazos y presupuesto claros.",
+          "Traduzco esa necesidad en un plan a medida: desarrollo web, automatización con IA, servidores, diseño, 3D o una combinación. Con alcance, plazos y presupuesto claros.",
       },
       {
         number: "03",
@@ -487,12 +478,12 @@ export const es: Translations = {
     ctaButton: "Agendar llamada gratis",
   },
   idCard: {
-    role: "Desarrollador Creativo & 3D",
+    role: "Desarrollador Web · IA & Automatización",
     idLabel: "ID · 2026",
     basedIn: "Ubicación",
     basedInValue: "Remoto · Todo el mundo",
     focus: "Enfoque",
-    focusValue: "UI/UX · Web · 3D",
+    focusValue: "Web · IA/n8n · Servidores · 3D",
     status: "Disponible",
   },
   projectDetailPage: {

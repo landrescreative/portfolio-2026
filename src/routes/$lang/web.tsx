@@ -18,14 +18,14 @@ import { buildSeo, ogImagePath, type Locale } from "@/lib/seo";
 
 const WEB_SEO = {
   es: {
-    title: "Desarrollo Web & UI/UX · Luis Andrés (LANDRES)",
+    title: "Desarrollo Web, IA & n8n · Luis Andrés (LANDRES)",
     description:
-      "Portafolio especializado en desarrollo web full-stack, React, Next.js, Webflow, Astro, diseño UI/UX en Figma y DevOps Linux por Luis Andrés.",
+      "Desarrollo web full-stack (WordPress, Elementor, Bricks, Next.js, React, Astro, PHP, Node.js), automatización con IA y n8n, y servidores VPS con Docker y Coolify, por Luis Andrés.",
   },
   en: {
-    title: "Web Development & UI/UX · Luis Andrés (LANDRES)",
+    title: "Web Development, AI & n8n · Luis Andrés (LANDRES)",
     description:
-      "Portfolio specialized in full-stack web development, React, Next.js, Webflow, Astro, Figma UI/UX design and Linux DevOps by Luis Andrés.",
+      "Full-stack web development (WordPress, Elementor, Bricks, Next.js, React, Astro, PHP, Node.js), AI and n8n automation, and VPS servers with Docker and Coolify, by Luis Andrés.",
   },
 } as const;
 
@@ -123,16 +123,16 @@ export function WebPortfolioPage() {
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-accent mb-4">
                   <Code2 className="size-3.5" />
-                  <span>Creative Developer · UI/UX · DevOps</span>
+                  <span>Web Developer · AI/n8n · Servers</span>
                 </div>
                 <h1 className="font-serif text-5xl tracking-tight text-ink md:text-7xl lg:text-8xl">
-                  {tx(lang, "Desarrollo Web & UI/UX", "Web Dev & UI/UX")}
+                  {tx(lang, "Desarrollo Web, IA & n8n", "Web Development, AI & n8n")}
                 </h1>
                 <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
                   {tx(
                     lang,
-                    "Plataformas digitales de alto rendimiento creadas con React, Next.js, Webflow, Astro, sistemas de diseño en Figma e infraestructura en servidores Linux.",
-                    "High-performance digital platforms crafted with React, Next.js, Webflow, Astro, Figma design systems and Linux server infrastructure.",
+                    "Plataformas digitales de alto rendimiento con WordPress (Elementor, Bricks), React, Next.js, Astro, sistemas de diseño en Figma e infraestructura en servidores Linux. También automatizaciones con IA y n8n.",
+                    "High-performance digital platforms with WordPress (Elementor, Bricks), React, Next.js, Astro, Figma design systems and Linux server infrastructure. Plus AI and n8n automation.",
                   )}
                 </p>
               </div>
@@ -254,8 +254,8 @@ export function WebPortfolioPage() {
         titleLine2={tx(lang, "Construyámoslo juntos.", "Let's build it together.")}
         subtitle={tx(
           lang,
-          "Escríbeme para cotizar tu sitio web, rediseño UI/UX, plataforma en React/Next.js o infraestructura en la nube.",
-          "Message me to discuss your website, UI/UX redesign, React/Next.js platform or cloud infrastructure.",
+          "Escríbeme para cotizar tu sitio web (WordPress o Next.js), una automatización con IA y n8n, o tus servidores VPS con Docker y Coolify.",
+          "Message me to scope your website (WordPress or Next.js), an AI and n8n automation, or your VPS servers with Docker and Coolify.",
         )}
         formContainerClassName="w-full max-w-2xl text-left"
         showContactInfo={false}

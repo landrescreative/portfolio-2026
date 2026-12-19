@@ -163,7 +163,7 @@ export function buildSeo({
   title,
   description,
   image = DEFAULT_OG_IMAGE,
-  imageAlt = `${SITE_NAME} · Creative Developer & 3D Artist`,
+  imageAlt = `${SITE_NAME} · Web Developer, AI & Automation`,
   type = "website",
   noindex = false,
   keywords,
@@ -264,42 +264,56 @@ export function servicesJsonLd(lang: Locale): Record<string, unknown> {
     lang === "en"
       ? [
           {
-            name: "Web & UI Design",
-            description: "Aesthetic, functional interfaces tailored to your brand identity.",
-          },
-          {
             name: "Web Development",
             description:
-              "Fast, secure front-end and back-end development optimised for SEO and conversion.",
+              "Custom websites and platforms with WordPress (Elementor, Bricks, WooCommerce), Next.js, React, TypeScript, Astro, PHP and Node.js.",
           },
           {
-            name: "UX Design",
+            name: "AI, Agents & Automation",
             description:
-              "Research, information architecture and user flows optimised for conversion.",
+              "Complex n8n workflows, AI agents and chatbots with OpenAI, Claude, Gemini and DeepSeek, RAG, MCP and multichannel integrations.",
+          },
+          {
+            name: "Servers & Infrastructure",
+            description:
+              "Linux VPS infrastructure with Docker, Coolify, Traefik/Nginx, SSL and automated backups.",
+          },
+          {
+            name: "UI/UX & Product Design",
+            description:
+              "Interface design, design systems and user flows in Figma focused on conversion.",
           },
           {
             name: "3D & Motion Graphics",
-            description: "3D animation, motion graphics and video post-production.",
+            description:
+              "3D modeling and animation in Blender, motion graphics, video post-production and WebGL.",
           },
         ]
       : [
           {
-            name: "Diseño Web y UI",
-            description: "Interfaces estéticas y funcionales adaptadas a la identidad de tu marca.",
-          },
-          {
             name: "Desarrollo Web",
             description:
-              "Programación frontend y backend rápida, segura y optimizada para SEO y conversión.",
+              "Webs y plataformas a medida con WordPress (Elementor, Bricks, WooCommerce), Next.js, React, TypeScript, Astro, PHP y Node.js.",
           },
           {
-            name: "Diseño UX",
+            name: "IA, Agentes y Automatización",
             description:
-              "Investigación, arquitectura de información y flujos de usuario optimizados.",
+              "Flujos complejos en n8n, agentes de IA y chatbots con OpenAI, Claude, Gemini y DeepSeek, RAG, MCP e integraciones multicanal.",
+          },
+          {
+            name: "Servidores e Infraestructura",
+            description:
+              "Infraestructura en VPS Linux con Docker, Coolify, Traefik/Nginx, SSL y respaldos automáticos.",
+          },
+          {
+            name: "Diseño UI/UX y Producto",
+            description:
+              "Diseño de interfaces, sistemas de diseño y flujos de usuario en Figma orientados a conversión.",
           },
           {
             name: "3D y Motion Graphics",
-            description: "Animación 3D, gráficos en movimiento y postproducción de video.",
+            description:
+              "Modelado y animación 3D en Blender, motion graphics, postproducción de video y WebGL.",
           },
         ];
 
@@ -336,17 +350,30 @@ export function servicesJsonLd(lang: Locale): Record<string, unknown> {
       name: "Luis Andrés",
       alternateName: "LANDRES",
       url: SITE_URL,
-      jobTitle: "Creative Developer & UI/UX Designer",
+      jobTitle: "Web Developer · AI, Automation & Servers",
       email: "mailto:landres.creative@gmail.com",
       image: absoluteUrl("/uploads/landres-banner.jpg"),
       knowsAbout: [
         "Web Development",
-        "React",
+        "WordPress",
+        "Elementor",
+        "Bricks Builder",
+        "WooCommerce",
         "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "AI Agents",
+        "Chatbots",
+        "n8n",
+        "RAG",
+        "MCP",
+        "Docker",
+        "Coolify",
+        "Linux VPS",
         "UI/UX Design",
         "3D Modeling",
         "Motion Graphics",
-        "DevOps",
       ],
       sameAs: [
         "https://behance.net/luishernandez303",

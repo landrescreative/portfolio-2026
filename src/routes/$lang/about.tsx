@@ -9,14 +9,14 @@ import { buildSeo, type Locale } from "@/lib/seo";
 
 const ABOUT_SEO = {
   es: {
-    title: "Sobre mí · Luis Andrés (LANDRES) | Creative Developer & 3D Artist",
+    title: "Sobre mí · Luis Andrés (LANDRES) | Desarrollo Web, IA & n8n",
     description:
-      "Conoce a Luis Andrés (LANDRES): diseña y construye productos digitales para startups y agencias, UI/UX, desarrollo web, 3D y DevOps Linux. Más de 6 años de experiencia.",
+      "Conoce a Luis Andrés (LANDRES): desarrollo web (WordPress, Elementor, Bricks, Next.js, React), agentes de IA y automatización con n8n, y servidores VPS con Docker y Coolify. Más de 6 años de experiencia.",
   },
   en: {
-    title: "About · Luis Andrés (LANDRES) | Creative Developer & 3D Artist",
+    title: "About · Luis Andrés (LANDRES) | Web Development, AI & n8n",
     description:
-      "Meet Luis Andrés (LANDRES): designs and builds digital products for startups and agencies, UI/UX, web development, 3D and Linux DevOps. 6+ years of experience.",
+      "Meet Luis Andrés (LANDRES): web development (WordPress, Elementor, Bricks, Next.js, React), AI agents and n8n automation, and VPS servers with Docker and Coolify. 6+ years of experience.",
   },
 } as const;
 

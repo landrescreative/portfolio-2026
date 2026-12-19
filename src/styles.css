@@ -154,6 +154,22 @@
   animation: filter-card-in 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+@keyframes visual-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Sober crossfade for the service diagram/still when the active row changes. */
+@utility animate-visual-in {
+  animation: visual-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
 @keyframes curtain-sweep {
   0% {
     transform: translateY(100%);
@@ -251,6 +267,7 @@
   .animate-reveal,
   .animate-page-reveal,
   .animate-filter-card,
+  .animate-visual-in,
   .animate-curtain,
   .animate-preloader-out,
   .animate-float,
