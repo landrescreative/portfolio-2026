@@ -1,0 +1,340 @@
+/* ---------------------------------------------------------------------------
+   Services stage — motion system.
+   Every animated layer has a static resting state that still reads well when
+   `prefers-reduced-motion` disables the animations.
+   ------------------------------------------------------------------------- */
+
+.svc-depth,
+.svc-depth-html {
+  transform: translate3d(0, calc((var(--p, 0.5) - 0.5) * var(--depth, 0) * 1px), 0);
+}
+
+@keyframes svc-scene-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.018);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scene-in {
+  animation: svc-scene-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes svc-detail-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-service-detail {
+  animation: svc-detail-in 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes svc-scan {
+  0% {
+    left: 4%;
+    opacity: 0;
+  }
+  14% {
+    opacity: 0.85;
+  }
+  100% {
+    left: 96%;
+    opacity: 0;
+  }
+}
+
+.svc-scan {
+  left: 4%;
+  animation: svc-scan 0.8s cubic-bezier(0.3, 0.6, 0.3, 1) both;
+}
+
+@keyframes svc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.svc-orbit {
+  transform-origin: var(--o, 400px 250px);
+  animation: svc-spin var(--dur, 40s) linear infinite;
+  animation-direction: var(--dir, normal);
+}
+
+@keyframes svc-float {
+  0%,
+  100% {
+    transform: translateY(-5px);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+.svc-float {
+  animation: svc-float var(--dur, 7s) ease-in-out var(--delay, 0s) infinite both;
+}
+
+@keyframes svc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.svc-rise {
+  animation: svc-rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0s) both;
+}
+
+@keyframes svc-packet {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  9% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+
+.svc-packet {
+  offset-distance: 46%;
+  animation: svc-packet var(--dur, 3s) linear var(--delay, 0s) infinite both;
+}
+
+@keyframes svc-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.svc-dash {
+  animation: svc-dash 1.6s linear infinite;
+}
+
+@keyframes svc-ping {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.svc-ping {
+  opacity: 0;
+  animation: svc-ping var(--dur, 3.2s) ease-out var(--delay, 0s) infinite;
+}
+
+@keyframes svc-breathe {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.svc-breathe {
+  animation: svc-breathe var(--dur, 3s) ease-in-out var(--delay, 0s) infinite;
+}
+
+@keyframes svc-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.svc-blink {
+  animation: svc-blink var(--dur, 1.8s) ease-in-out var(--delay, 0s) infinite;
+}
+
+@keyframes svc-caret {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  95% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.svc-caret {
+  animation: svc-caret 1.1s steps(1, end) infinite;
+}
+
+@keyframes svc-load {
+  from {
+    transform: scaleX(0.32);
+  }
+  to {
+    transform: scaleX(0.94);
+  }
+}
+
+.svc-load {
+  animation: svc-load var(--dur, 2.4s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+
+@keyframes svc-ecg {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+.svc-ecg {
+  animation: svc-ecg 2.4s linear infinite;
+}
+
+@keyframes svc-cursor {
+  0% {
+    offset-distance: 0%;
+  }
+  22% {
+    offset-distance: 38%;
+  }
+  34% {
+    offset-distance: 38%;
+  }
+  58% {
+    offset-distance: 72%;
+  }
+  70% {
+    offset-distance: 72%;
+  }
+  90% {
+    offset-distance: 100%;
+  }
+  100% {
+    offset-distance: 0%;
+  }
+}
+
+.svc-cursor {
+  offset-distance: 24%;
+  animation: svc-cursor 10s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+
+@keyframes svc-eq {
+  from {
+    transform: scaleY(0.4);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.svc-eq {
+  transform-origin: bottom;
+  animation: svc-eq var(--dur, 0.9s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+
+.svc-eq-bar {
+  transform-origin: bottom;
+  animation: svc-eq 0.9s ease-in-out var(--delay, 0s) infinite alternate;
+}
+
+@keyframes svc-render-fill {
+  from {
+    transform: scaleX(0.04);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.svc-render-fill {
+  transform: scaleX(0.68);
+  transform-origin: left center;
+  animation: svc-render-fill 8.5s linear infinite;
+}
+
+@keyframes svc-sat {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+.svc-satellite {
+  offset-distance: 20%;
+  animation: svc-sat 4.6s linear infinite;
+}
+
+/* Off-screen stages hold their loops until they are back in view. */
+.svc-root.svc-idle .svc-scene *,
+.svc-root.svc-idle .svc-eq-bar {
+  animation-play-state: paused !important;
+}
+
+.svc-root.svc-idle .svc-scene .svc-depth,
+.svc-root.svc-idle .svc-scene .svc-depth-html {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-root *,
+  .svc-root *::before,
+  .svc-root *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .svc-depth,
+  .svc-depth-html {
+    transform: none !important;
+  }
+
+  .svc-packet {
+    offset-distance: 46%;
+  }
+
+  .svc-cursor {
+    offset-distance: 24%;
+  }
+
+  .svc-ping {
+    opacity: 0;
+  }
+
+  .svc-scan {
+    display: none;
+  }
+}
