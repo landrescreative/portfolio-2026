@@ -192,7 +192,7 @@ export function ServiceVisual({ index, lang, compact = false }: ServiceVisualPro
   return (
     <div aria-hidden="true" className="h-full w-full">
       {index === 0 ? (
-        <StageImage src="/uploads/naxine_browser_mockup_clean.webp" className="object-center" />
+        <StageImage src="/uploads/next-era-cover.webp" className="object-center" />
       ) : null}
       {index === 1 ? compact ? <AgentsCompact lang={lang} /> : <AgentsVisual lang={lang} /> : null}
       {index === 2 ? <ServersVisual /> : null}

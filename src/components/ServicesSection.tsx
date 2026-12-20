@@ -64,7 +64,7 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative my-24 overflow-hidden rounded-[min(3vw,40px)] border border-canvas/10 bg-ink px-5 py-8 text-canvas sm:px-8 md:px-12 md:py-10"
+      className="relative my-32 overflow-hidden rounded-[min(3vw,40px)] border border-canvas/10 bg-ink px-5 py-10 text-canvas sm:px-8 md:my-36 md:px-12 md:py-12"
     >
       {/* Subtle technical grid + warm corner light, kept behind the content */}
       <div
