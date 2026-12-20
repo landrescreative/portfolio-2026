@@ -271,8 +271,7 @@ function ProjectDetailPage() {
   const challengeNumber = challengeText ? sectionNumber++ : null;
   const solutionNumber = solutionText ? sectionNumber++ : null;
   const deliverablesNumber = deliverables.length > 0 ? sectionNumber++ : null;
-  const metricsNumber =
-    project.metrics && project.metrics.length > 0 ? sectionNumber++ : null;
+  const metricsNumber = project.metrics && project.metrics.length > 0 ? sectionNumber++ : null;
   const sectionLabel = (value: number | null) =>
     value === null ? "" : String(value).padStart(2, "0");
 

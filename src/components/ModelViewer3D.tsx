@@ -92,8 +92,14 @@ export const CONEJO_MODELS: ModelOption[] = [
   },
   {
     id: "conejo-caja",
-    name: { es: "Conejo Jardinero · Con Caja de Empaque", en: "Gardener Rabbit · In Packaging Box" },
-    role: { es: "Edición Coleccionista con Empaque Translúcido", en: "Collector Edition with Packaging Box" },
+    name: {
+      es: "Conejo Jardinero · Con Caja de Empaque",
+      en: "Gardener Rabbit · In Packaging Box",
+    },
+    role: {
+      es: "Edición Coleccionista con Empaque Translúcido",
+      en: "Collector Edition with Packaging Box",
+    },
     url: "/models/conejomodelo-caja.glb",
     originalSize: "40.8 MB (Blend)",
     optimizedSize: "8.8 MB (GLB)",

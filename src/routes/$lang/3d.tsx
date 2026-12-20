@@ -388,7 +388,10 @@ const THREE_D_MODELS: ThreeDModelItem[] = [
       {
         src: "/uploads/art-toy-conejo-front.webp",
         alt: "Art Toy Conejo Vista Completa",
-        caption: { es: "Escultura completa con base y herramientas", en: "Full sculpture with pedestal base and tools" },
+        caption: {
+          es: "Escultura completa con base y herramientas",
+          en: "Full sculpture with pedestal base and tools",
+        },
       },
     ],
   },

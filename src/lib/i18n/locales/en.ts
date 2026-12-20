@@ -147,47 +147,42 @@ export const en = {
   services: {
     title: "Services",
     subtitle:
-      "Web development, AI, automation, servers and 3D. From Figma to production, with one point of contact.",
+      "Web development, AI, servers and 3D. From Figma to production, with one point of contact.",
     items: [
       {
         number: "01",
+        tab: "Web",
         title: "Web Development",
-        tagline: "Custom websites and platforms, fast and easy to manage.",
-        description:
-          "WordPress (Elementor, Bricks, WooCommerce) or Next.js and React for custom platforms.",
-        stack: "WordPress · Elementor · Bricks · WooCommerce · Next.js · React",
+        tagline: "Websites and platforms that convert.",
+        stack: ["WordPress", "Elementor", "Next.js", "React"],
       },
       {
         number: "02",
+        tab: "AI & n8n",
         title: "AI, Agents & Automation",
-        tagline: "Automate busywork and serve customers with AI.",
-        description:
-          "n8n workflows, AI agents and chatbots connected to WhatsApp, Telegram, Slack or your CRM.",
-        stack: "n8n · OpenAI · Claude · Gemini · DeepSeek · RAG · MCP",
+        tagline: "Automate tasks and serve customers with AI.",
+        stack: ["n8n", "AI Agents", "Chatbots", "RAG", "MCP"],
       },
       {
         number: "03",
+        tab: "Servers",
         title: "Servers & Infrastructure",
-        tagline: "Your site on your own VPS: secure and predictable.",
-        description:
-          "Docker, Coolify, Traefik or Nginx with SSL, automated backups and monitoring on your Linux VPS.",
-        stack: "Linux VPS · Docker · Coolify · Traefik · Nginx · SSL",
+        tagline: "Your site on your own VPS, with SSL and backups.",
+        stack: ["Docker", "Coolify", "Nginx", "Backups"],
       },
       {
         number: "04",
+        tab: "UI/UX",
         title: "UI/UX & Product Design",
-        tagline: "Clear interfaces that turn visits into customers.",
-        description:
-          "Interface, design system and user flows in Figma, focused on clarity, usability and conversion.",
-        stack: "Figma · Design systems · Prototyping · CRO · Usability",
+        tagline: "UI/UX design and design systems that convert.",
+        stack: ["Figma", "Design systems", "CRO"],
       },
       {
         number: "05",
+        tab: "3D & Motion",
         title: "3D & Motion Graphics",
-        tagline: "The visual edge: 3D, animation and video for your brand.",
-        description:
-          "Modeling and animation in Blender, motion graphics and WebGL pieces with Three.js when the project calls for more.",
-        stack: "Blender · After Effects · Motion Graphics · Three.js · WebGL",
+        tagline: "3D, motion and WebGL to bring your brand to life.",
+        stack: ["Blender", "After Effects", "Three.js"],
       },
     ],
   },

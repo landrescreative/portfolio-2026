@@ -149,47 +149,42 @@ export const es: Translations = {
   services: {
     title: "Servicios",
     subtitle:
-      "Desarrollo web, IA, automatización, servidores y 3D. De Figma a producción, con un solo interlocutor.",
+      "Desarrollo web, IA, servidores y 3D. De Figma a producción, con un solo interlocutor.",
     items: [
       {
         number: "01",
+        tab: "Web",
         title: "Desarrollo Web",
-        tagline: "Webs y plataformas a medida, rápidas y fáciles de gestionar.",
-        description:
-          "WordPress (Elementor, Bricks, WooCommerce) o Next.js y React para plataformas a medida.",
-        stack: "WordPress · Elementor · Bricks · WooCommerce · Next.js · React",
+        tagline: "Webs y plataformas a medida que convierten.",
+        stack: ["WordPress", "Elementor", "Next.js", "React"],
       },
       {
         number: "02",
+        tab: "IA & n8n",
         title: "IA, Agentes & Automatización",
-        tagline: "Automatiza tareas y atiende a tus clientes con IA.",
-        description:
-          "Flujos en n8n, agentes de IA y chatbots conectados a WhatsApp, Telegram, Slack o tu CRM.",
-        stack: "n8n · OpenAI · Claude · Gemini · DeepSeek · RAG · MCP",
+        tagline: "Automatiza tu operación y atiende con IA.",
+        stack: ["n8n", "Agentes IA", "Chatbots", "RAG", "MCP"],
       },
       {
         number: "03",
+        tab: "Servidores",
         title: "Servidores & Infraestructura",
-        tagline: "Tu web en un VPS propio, segura y sin sustos.",
-        description:
-          "Docker, Coolify, Traefik o Nginx con SSL, respaldos automáticos y monitoreo en tu VPS Linux.",
-        stack: "VPS Linux · Docker · Coolify · Traefik · Nginx · SSL",
+        tagline: "Tu web en un VPS propio, con SSL y respaldos.",
+        stack: ["Docker", "Coolify", "Nginx", "Backups"],
       },
       {
         number: "04",
+        tab: "UI/UX",
         title: "Diseño UI/UX & Producto",
-        tagline: "Interfaces claras que convierten visitas en clientes.",
-        description:
-          "Interfaz, sistema de diseño y flujos en Figma, con foco en claridad, usabilidad y conversión.",
-        stack: "Figma · Sistemas de diseño · Prototipado · CRO · Usabilidad",
+        tagline: "Diseño UI/UX y sistemas que convierten.",
+        stack: ["Figma", "Sistemas de diseño", "CRO"],
       },
       {
         number: "05",
+        tab: "3D & Motion",
         title: "3D & Motion Graphics",
-        tagline: "El plus visual: 3D, animación y video para tu marca.",
-        description:
-          "Modelado y animación en Blender, motion graphics y piezas WebGL con Three.js cuando el proyecto lo pide.",
-        stack: "Blender · After Effects · Motion Graphics · Three.js · WebGL",
+        tagline: "3D, motion y WebGL para dar vida a tu marca.",
+        stack: ["Blender", "After Effects", "Three.js"],
       },
     ],
   },
